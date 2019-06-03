@@ -175,10 +175,8 @@ The 32 bit result per event results is made up by a 27 bit time (multiples of 2n
 ===Sample Interface===
 Simple codes were written in Python and Labview for users to quickly familiarize with the devices. The Python script works across all operating systems since it does not rely on any external libraries in C.
 
-'''Developer NOTE (05/24/2019):''' There are two sets of Python scripts in the repository, the codes in master branch were used in Quantum Optics Lab in CQT relies on readevents4.c. This does not work across platform. To access the cross platform scripts, switch to the Python_CrossOS branch.
-
 ====Labview Interface====
-Access to the device is can be made easily through serial communication, which requires NI-VISA package pre-installed in the Labview environment. The Labview sample code is available in the github folder [https://github.com/s-fifteen-instruments/time_stamp/tree/master/labview here]. 
+Access to the device is can be made easily through serial communication, which requires NI-VISA package pre-installed in the Labview environment. The Labview sample code is available in the github folder [https://github.com/s-fifteen-instruments/Timestamp_TDC/tree/master/labview here]. 
 
 The counting functions of the device can be tested with Counter.vi, which allows user to set basic configurations like standard trigger modes, counter mode, gate timing. Before running the VI, it is important to note the COM port used for your device, then set the correct COM port on VISA resource name. The rough guide to getting the counter running is listed below:
 
@@ -190,7 +188,6 @@ The counting functions of the device can be tested with Counter.vi, which allows
 # You will see the return characters of the device updating along with the waveform chart for the readings.
 # If you wish to stop counting, or change config, please use the stop button provided.
 # Note: Terminating the VI abruptly during run without using the STOP button might cause error in subsequent runs. Run VI again from step 3 and click the stop button before stopping to get around this bug.
-Screenshot of the counter front end [https://github.com/s-fifteen-instruments/time_stamp/blob/Python_CrossOS/labview/counter_frontend.jpg here.]
 
 For testing the timestamp function, we can use Timestamp.vi. This is a similar function to Counter.vi, with the exception that it does not read termination characters in the timestamp mode as the device return characters are streaming without any end of lines. Note that for this version, the VI will run continuously and refresh timestamp data for every loop. The data do not concatenate across loops and the saved file is rewritten every time. One can make slight modifications to the VI for the data to concatenate but note the effect on the computer memory for prolonged recordings. Note that the loop of the timestamp function has a constant delay of 500 ms , which is arbitrary. One can shorten this time but must note there should be some time allocated for the device to finish parsing the values.
 
@@ -200,10 +197,8 @@ Steps to use the VI is outlined below:
 # Run VI.
 # You will see that the spreadsheet string is updated every 0.5 s with timestamp data parsed from binary arrays generated within the gate time.
 
-Screenshot for timestamp front end [https://github.com/s-fifteen-instruments/time_stamp/blob/Python_CrossOS/labview/timestamp_frontend.png here.]
-
 ====Python Interface====
-A script independent of the original C-file was written, giving user the ability to use the counting and timestamp mode independent of software environment. The required packages to use this Python script are below.
+A [https://github.com/s-fifteen-instruments/Timestamp_TDC/tree/master/python script] independent of the original C-file was written, giving user the ability to use the counting and timestamp mode independent of software environment. The required packages to use this Python script are below.
   Required Packages:
   tkinter
   numpy
@@ -232,4 +227,4 @@ The second sample script is '''timestamp_FPGA''' , which uses the device in the 
 ===Contacts===
 For details regarding the device and questions, please contact
   info@s-fifteen.com
-Please include your device model, serial in addition of your questions. We will appreciate if you could provide some log or screenshots for us to better assist you. Thank you!
+Please include your device model and serial code together with your questions. Any log or screenshots for us would help too. Thank you!
