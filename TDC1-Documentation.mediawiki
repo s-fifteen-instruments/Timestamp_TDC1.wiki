@@ -145,7 +145,7 @@ In singles mode, device will return the counts for each channel in ASCII charact
 ||Ch1||Ch2||Ch3||Ch4
 |}
 
-In pairs mode, device will return the counts for each channel and coincidences of four pairs of detection channels.
+In pairs mode, device will return the counts for each channel and coincidences of four pairs of detection channels. Note that coincidence events is triggered by overlap in pulses.
 {|class="wikitable"
 |-
 !Return Character
