@@ -230,6 +230,8 @@ The second sample script is '''timestamp_FPGA''' , which uses the device in the 
 The event pattern is
   [no signal] [Signal at Ch 4][Signal at Ch 3][Signal at Ch 2][Signal at Ch 1]  [27-bit timestamp in nanoseconds]
 
+Note: When there is no signal, the device will flag a no signal character on the event pattern after a period of 270 ms. If your integration time is less than that, it is unlikely you will see this flag in the event there is no signal.
+
 ===Contacts===
 For details regarding the device and questions, please contact
   info@s-fifteen.com
