@@ -2,7 +2,7 @@
 
 
 ===Technical specifications===
-The TDC1 is a combined moderate-speed counter and timestagging device
+The TDC1 is a combined moderate-speed counter and timetagging device
 for processing electrical pulses in four independent inputs. It can accept a
 wide range of standardized signal standards including (NIM and TTL), is
 completely powered from a USB2 connection. The internal clock source can be
