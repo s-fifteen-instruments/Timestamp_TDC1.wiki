@@ -203,7 +203,7 @@ Steps to use the VI is outlined below:
 # You will see that the spreadsheet string is updated every 0.5 s with timestamp data parsed from binary arrays generated within the gate time.
 
 ====Python Interface====
-A [https://github.com/s-fifteen-instruments/Timestamp_TDC/tree/master/python script] independent of the original C-file was written, giving user the ability to use the counting and timestamp mode independent of software environment. The required packages to use this Python script are below.
+A [https://github.com/s-fifteen-instruments/pyS15] independent of the original C-file was written, giving user the ability to use the counting and timestamp mode independent of software environment. The required packages to use this Python script are below.
   Required Packages:
   tkinter
   numpy
