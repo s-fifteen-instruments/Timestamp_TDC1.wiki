@@ -68,8 +68,8 @@ level between -3.3V and +3.3V)
 |-
 |Timing jitter|| <200ps (nominal)
 |-
-|Maximal counting rate|| >10Mevents/s average, >250 Mevents/s in bursts of <512
-events (see detail specification)
+|Maximal counting rate|| >10Mevents/s average, >250 Mevents/s in bursts of <256
+events 
 |-
 |Dead time between events || None
 |-
