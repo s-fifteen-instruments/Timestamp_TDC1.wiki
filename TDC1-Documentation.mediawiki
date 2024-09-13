@@ -1,7 +1,7 @@
 ==TDC1==
 
 
-===Technical specifications===
+===Technical Specifications===
 The TDC1 is a combined moderate-speed counter and timetagging device
 for processing electrical pulses in four independent inputs. It can accept a
 wide range of standardized signal standards including (NIM and TTL), is
@@ -34,6 +34,8 @@ identify complex detector patterns with a single device.
 |-
 |Input standards ||TTL, NIM, custom (positive or negative pulses with a trigger
 level between -3.3V and +3.3V)
+|- 
+|Absolute Maximum Input Amplitude || +4.2V/-4.2V
 |-
 |Minimal pulse width ||2ns
 |-
